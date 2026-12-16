@@ -1,0 +1,15 @@
+ARSENAL - Forge 1.20.1
+
+COMPILAR
+ En PC: instala Java 17 y Gradle 8.8, abre esta carpeta y ejecuta: gradle build
+ Sin PC: sube TODO (incluida la carpeta .github) a un repo de GitHub, entra en Actions y descarga "arsenal-jar".
+ El .jar va en la carpeta mods.
+
+CONTROLES
+ Clic izquierdo: disparar     Clic derecho (mantener): apuntar     R: recargar
+ Agacharse: menos dispersion y retroceso
+ Caja de municion (clic derecho): rellena la reserva de todas tus armas
+ Muneco: clic derecho sin arma = moverse/parar; agachado + clic derecho = quitarlo
+ Las armas estan en la pestana creativa "Arsenal".
+
+Los ajustes de dano, cadencia, etc. estan en Arsenal.java.
